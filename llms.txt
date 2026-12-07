@@ -18,9 +18,9 @@
 - Physical therapy clinic
 
 ## Guides
+- [Orthotics Near Me in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/orthotics-near-me-barrie/): If you're searching for orthotics near me in Barrie, look for a provider who asks about your symptoms, activities, and footwear before recommending a device.
 - [Orthotics barrie: A Customer's Guide to Getting Started](https://local-business-guides.github.io/pro-motion-healthcare-barrie/orthotics-barrie/): Orthotics barrie guidance for a more informed custom orthotics decision in Barrie, Ontario.
 - [Best orthotics in barrie for your everyday needs](https://local-business-guides.github.io/pro-motion-healthcare-barrie/best-orthotics-in-barrie/): Find the best orthotics in barrie for practical foot support and a clearer next step in Barrie.
-- [Orthotics Near Me in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/orthotics-near-me-barrie/): If you're searching for orthotics near me in Barrie, look for a provider who asks about your symptoms, activities, and footwear before recommending a device.
 - [Custom Made Insoles in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/custom-made-insoles-barrie/): If you are asking about custom made insoles in barrie, start with a provider who can assess your feet, listen to what is bothering you, and explain whether
 - [Orthotics Clinic in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/orthotics-clinic-barrie/): If you're searching for an orthotics clinic in barrie, start with a provider who can connect your symptoms and daily needs to a clear recommendation.
 - [Custom Orthotics in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/custom-orthotics-barrie/): If you are looking for custom orthotics in Barrie, they are shoe inserts shaped or selected to support your feet and manage pressure based on your needs.
@@ -40,6 +40,7 @@
 - [orthotics & prosthetics service barrie, what to ask](https://local-business-guides.github.io/pro-motion-healthcare-barrie/orthotics-prosthetics-service-barrie/): Find orthotics & prosthetics service barrie guidance and learn what to prepare for a local care conversation.
 
 ## Newsroom
+- [Barrie Patients Can Learn About Custom Orthotics in Pro Motion Healthcare’s New Resource](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/2026-12-07-barrie-patients-can-learn-about-custom-orthotics/): Pro Motion Healthcare has published an orthotics guide for Barrie residents, with versions on its website, YouTube, a podcast and SoundCloud. (2026-12-07)
 - [Pro Motion Healthcare Publishes Guide to Top Rated Orthotics in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/2026-11-26-pro-motion-healthcare-publishes-guide-to-top-rated/): Pro Motion Healthcare published a guide to top rated orthotics in Barrie, with related video, podcast and audio versions available this week. (2026-11-26)
 - [Barrie Readers Can Find Orthotics Guide in Four Formats](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/2026-11-26-barrie-readers-can-find-orthotics-guide-in-four/): Pro Motion Healthcare has released a guide to top rated orthotics in Barrie, with versions on its website, YouTube, a podcast and SoundCloud. (2026-11-26)
 - [Barrie Readers Can Find Pro Motion Healthcare’s Orthotics Guide in Four Formats](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/2026-11-13-barrie-readers-can-find-pro-motion-healthcare-s/): Pro Motion Healthcare has published a guide to local orthotics in Barrie as a website article, YouTube video, podcast and SoundCloud audio. (2026-11-13)
@@ -57,4 +58,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/pro-motion-healthcare-barrie/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/rss.xml)
-- [Main resource site](https://pro-motion-healthcare-barrie.localwebsites.chatgpt.site/news/2026-11-26-pro-motion-healthcare-publishes-new-guide-to-top-rated/)
+- [Main resource site](https://pro-motion-healthcare-barrie.localwebsites.chatgpt.site/news/2026-11-26-pro-motion-healthcare-shares-new-guide-to-orthotics-in/)
