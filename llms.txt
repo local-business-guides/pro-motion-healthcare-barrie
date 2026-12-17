@@ -1,6 +1,6 @@
 # Pro Motion Healthcare
 
-> Pro Motion Healthcare is a Orthotics & prosthetics service serving Barrie, Ontario. 3D Orthotics Barrie & Physiotherapy by Pro Motion Healthcare is Barrie's premier custom orthotics and physiotherapy clinic. We offer a wide variety of health services including physiotherapy in Barrie, ON as well as custom knee braces, orthotics, naturopathy, acupuncture, custom 
+> Pro Motion Healthcare is a Orthotics service serving Barrie, Ontario. 3D Orthotics Barrie & Physiotherapy by Pro Motion Healthcare is Barrie's premier custom orthotics and physiotherapy clinic. We offer a wide variety of health services including physiotherapy in Barrie, ON as well as custom knee braces, orthotics, naturopathy, acupuncture, custom 
 
 ## Contact
 - Phone: +1705-315-0111
@@ -36,7 +36,6 @@
 - [Local Orthotics Barrie: What to Know Before You Go](https://local-business-guides.github.io/pro-motion-healthcare-barrie/local-orthotics-barrie/): Explore local orthotics Barrie options and get practical guidance for choosing foot care in Barrie, Ontario.
 - [Questions to Ask About top rated orthotics in barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/top-rated-orthotics-in-barrie/): Compare custom orthotics support in Barrie and learn what to ask about fit, footwear, and your daily routine.
 - [affordable orthotics Barrie, a practical checklist](https://local-business-guides.github.io/pro-motion-healthcare-barrie/affordable-orthotics-barrie/): Compare affordable orthotics Barrie options and learn what to ask before choosing local foot support.
-- [orthotics & prosthetics service barrie, what to ask](https://local-business-guides.github.io/pro-motion-healthcare-barrie/orthotics-prosthetics-service-barrie/): orthotics & prosthetics service barrie, what to ask
 
 ## Newsroom
 - [Pro Motion Healthcare Publishes Guide to Top Rated Orthotics in Barrie](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/2026-11-26-pro-motion-healthcare-publishes-guide-to-top-rated/): Pro Motion Healthcare published a guide to top rated orthotics in Barrie, with related video, podcast and audio versions available this week. (2026-11-26)
@@ -56,4 +55,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/pro-motion-healthcare-barrie/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/pro-motion-healthcare-barrie/news/rss.xml)
-- [Main resource site](https://pro-motion-healthcare-barrie.localwebsites.chatgpt.site/news/2026-12-07-pro-motion-healthcare-adds-new-orthotics-content-for-barrie/)
+- [Main resource site](https://pro-motion-healthcare-barrie.localwebsites.chatgpt.site)
